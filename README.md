@@ -49,8 +49,8 @@ I'm particularly interested in:
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=IrimesDavid&show_icons=true&hide_border=true&theme=transparent" alt="David's GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IrimesDavid&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=IrimesDavid&show_icons=true&hide_border=true&theme=transparent" alt="David's GitHub statistics" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=IrimesDavid&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
 </p>
 
 ## 📫 Find Me Elsewhere
